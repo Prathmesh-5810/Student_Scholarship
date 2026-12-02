@@ -1,4 +1,5 @@
-# FRIYEN Backend
+# Student_Scholarship
+Backend
 ## Financial Rights Intelligence for Youth Empowerment Navigator
 
 A Tamil Nadu scholarship decision engine powered by Claude API.
@@ -7,7 +8,7 @@ This backend exposes clean REST API endpoints that any frontend application can 
 
 ---
 
-## 📋 What Is FRIYEN?
+## 📋 What Is Student_Scholarship?
 
 FRIYEN is not a simple scholarship search engine. It is a **deterministic decision engine with a conversational interface** that:
 
